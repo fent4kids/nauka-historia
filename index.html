@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rusyfikacja i germanizacja</title>
+<meta name="description" content="Nauka na sprawdzian z historii: rusyfikacja i germanizacja. Plan nauki, fiszki, quiz, gry i pomoc AI – ułożone pod ADHD.">
+<meta name="theme-color" content="#F3F5F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D121B" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231C4E90'/%3E%3Cpath d='M0 0h16v32H8a8 8 0 0 1-8-8z' fill='%2393600F'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='%23fff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="gut"><div class="col top-in">
+    <a class="brand" href="#start"><span class="b1">Rusyfikacja</span> <span class="amp">i</span> <span class="b2">germanizacja</span></a>
+    <div class="hud">
+      <span class="pill" id="xp"><span id="xpv">0 XP</span></span>
+      <button type="button" class="tbtn" id="timerBtn"></button>
+      <button type="button" class="tx" id="timerReset" aria-label="Zatrzymaj timer" hidden><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div></div>
+  <div class="tbar"><i id="tprog"></i></div>
+</header>
+
+<main class="gut"><div class="col">
+  <section class="view" data-view="start" id="v-start"></section>
+  <section class="view" data-view="nauka" id="v-nauka" hidden></section>
+  <section class="view" data-view="fiszki" id="v-fiszki" hidden></section>
+  <section class="view" data-view="quiz" id="v-quiz" hidden></section>
+  <section class="view" data-view="pamiec" id="v-pamiec" hidden></section>
+  <section class="view" data-view="gry" id="v-gry" hidden></section>
+</div></main>
+
+<nav class="nav" aria-label="Tryby nauki">
+  <div class="gut"><div class="col nav-in">
+    <a href="#start"><span class="ni"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5V20h-5v-5H9v5H4z"/></svg></span>Start</a>
+    <a href="#nauka"><span class="ni"><svg viewBox="0 0 24 24"><path d="M3 5.5c2.5-1 6-1 9 1 3-2 6.5-2 9-1V19c-2.5-1-6-1-9 1-3-2-6.5-2-9-1z"/><path d="M12 6.5V20"/></svg></span>Nauka</a>
+    <a href="#fiszki"><span class="ni"><svg viewBox="0 0 24 24"><rect x="3" y="7.5" width="14" height="12" rx="2"/><path d="M7 4.5h12a2 2 0 0 1 2 2V16"/></svg></span>Fiszki</a>
+    <a href="#quiz"><span class="ni"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m8.5 12.3 2.4 2.4 4.8-5"/></svg></span>Quiz</a>
+    <a href="#pamiec"><span class="ni"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.1 2.1 0 0 0-3-3L5 17z"/><path d="m14 8 3 3"/></svg></span>Z głowy</a>
+    <a href="#gry"><span class="ni"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9" cy="9" r="1.4" fill="currentColor"/><circle cx="15" cy="15" r="1.4" fill="currentColor"/><circle cx="15" cy="9" r="1.4" fill="currentColor"/><circle cx="9" cy="15" r="1.4" fill="currentColor"/></svg></span>Gry</a>
+  </div></div>
+</nav>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<div class="modal" id="breakModal" hidden role="dialog" aria-modal="true" aria-labelledby="breakTitle">
+  <div class="modal-box">
+    <span class="eyebrow">Blok skończony · +15 XP</span>
+    <h2 id="breakTitle" class="big">Przerwa na ruch</h2>
+    <p id="breakTip"></p>
+    <span class="count-big" id="breakLeft">3:00</span>
+    <div class="row" style="justify-content:center">
+      <button type="button" class="btn btn-primary" id="breakNext">Kolejny blok</button>
+      <button type="button" class="btn" id="breakClose">Koniec na teraz</button>
+    </div>
+  </div>
+</div>
+
+<noscript><p style="padding:24px">Ta strona potrzebuje włączonego JavaScriptu.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/start.js"></script>
+<script src="js/learn.js"></script>
+<script src="js/practice.js"></script>
+<script src="js/games.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
